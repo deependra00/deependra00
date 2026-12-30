@@ -8,8 +8,6 @@ I work with **SQL, Python (Pandas, NumPy), Power BI, and Excel** to clean, analy
 
 ### 🔧 Core Tech Stack
 
-### 🔧 Core Tech Stack
-
 **Programming & Databases**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
